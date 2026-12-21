@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    background: white;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+}
+
+/* Bagian Header/Navigasi */
+
+.container-nav {
+    padding: 30px 30px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: baseline;
+    align-items: baseline;
+    background: #7887;
+}
+
+.logo {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    img {
+        width: 80px;
+    }
+    h5 {
+        line-height: 1.4;
+        font-size: 13pt;
+    }
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+nav a {
+    width: 230px;
+    padding: 5px 10px;
+}
+
+nav .nav-link:hover {
+    background: #a6fa97;
+}
+
+dipilih {
+    background: #26ff00;
+    padding: 10px 10px;
+    border-radius: 500px;
+}
+
+button {
+    padding: 10px 10px;
+    border: none;
+    background: #f00;
+    color: white;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+
+
+
+/* Bagian Tampilan */
+
+.container-tampilan {
+    padding: 30px 30px ;
+}
+
+#dashboard {
+    background: red;
+    h2 {
+        margin: 0;
+    }
+}
+
+
+@media (max-width: 765px) {
+    section {
+        flex-direction: column;
+    }
+
+    .container-nav {
+
+        align-items: center;
+        nav {
+            flex-direction: row;
+            gap: 20px;
+            margin-top: 20px;
+            margin-bottom: 0px;
+            line-height: 1.0;
+            a, button {
+                text-align: center;
+                width: 100px;
+            }
+        }
+        p {
+            display: none;
+        }
+    }
+}

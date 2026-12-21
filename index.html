@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Absensi PUTI</title>
+    <link rel="icon" type="png" href="logo.png">
+    <style>
+        body {
+            margin: 0;
+            background: white;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+        .container-login {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+         .logo img {
+            width: 80px;
+            margin-bottom: 0%;
+        }
+
+        .login {
+            width: auto;
+            line-height: 0px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 200px 400px;
+            background: #93e9be;
+            border-radius: 30px;
+            
+            h2, h3{
+                text-align: center;
+            }
+            h2 {
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                margin-bottom: 10px;
+        
+            }
+            h3 {
+                font-style: italic;
+                font-weight: lighter;
+                margin-top: 20px;
+                margin-bottom: 30px;
+            }
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            
+        }
+
+        form input {
+            width: 300px;
+            height: 5px;
+
+            border: 3px solid #fff700;
+            border-radius: 10px;
+            padding: 10px  ;
+            outline: none;
+        }
+
+        form button {
+            width: 150px;
+            height: 30px;
+            margin-top: 4px;
+
+            border: 0;
+            border-radius: 20px;
+            transition: 1s;
+        }
+
+        form input:focus {
+            border-color: #06361e;
+        }
+
+        form button:hover {
+            background: #fff700;
+            transition: 1s;
+        }
+       
+
+        @media (max-width: 765px) {
+            container
+            .login {
+                padding: 200px 70px;
+            }
+        }
+    </style>
+    <script>
+        function masuk(form) {
+            var username = form.username.value;
+            var password = form.password.value;
+
+            var u1 = "tatum01@puti.com";
+            var p1 = "tatum1234.rcase";
+            var u2 = "fahmi02@puti.com";
+            var p2 = "fahmi1234.hsvdh";
+
+            var a1 = "afcel1@adminputi.com";
+            var ap1 = "adminafcel.1234";
+
+            if (username && password) {
+                if (username === u1) {
+                    if (password === p1) {
+                        pesan = "Login Berhasil";
+                        pesan2 = "Selamat datang, Tatum Mina!";
+                    } else {
+                        pesan = "Maaf password anda salah!";
+                    }
+                } else if (username === u2) {
+                    if (password === p2) {
+                        pesan = "Login Berhasil";
+                        pesan2 = "Selamat datang, Afcel Fahmi!";
+                    } else {
+                    pesan = "Maaf password anda salah!";
+                    }
+                } else if (username === a1) {
+                    if (password === ap1) {
+                        pesan = "Login Sebagai Admin Berhasil!";
+                        pesan2 = "Selamat datang, Afcel!";
+                    } else {
+                    pesan = "Maaf password anda salah!";
+                    }
+                } else {
+                    pesan = "Maaf username anda salah!";
+                }
+            } else {
+                pesan = "Mohon Masukkan Username dan Password!";
+            }
+
+            alert(pesan);
+            alert(pesan2)
+
+            if (pesan === "Login Berhasil") {
+                window.location.href = "https://forms.gle/3BBBZPnZzSNDqWUi6";
+            } else if (pesan === "Login Sebagai Admin Berhasil!") {
+                window.location.href = "dashboard.html";
+            } else {
+                alert("Login Error");
+            }
+        }
+
+    </script>
+</head>
+<body>
+    <section class="container-login">
+        <div class="login">
+            <h1 class="logo"><img src="logo.png" alt=""></h1>
+            <h2>Selamat Datang</h2>
+            <h2>Sistem Kehadiran Online</h2>
+            <h3>PUTISregep v.0.1</h3> <br><br>
+            <form action="">
+                <input type="text" name="username" placeholder="Username" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <br>
+                <button type="button" onclick="masuk(this.form)" class="btn-form">Masuk</button>
+            </form>
+        </div>
+    </section>   
+</body>
+</html>                                                                                                                                
