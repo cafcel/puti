@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PUTI</title>
+    <link rel="icon" type="png" href="logo.png">
+    <link rel="stylesheet" href="dashboardstyle.css">
+</head>
+<body>
+    <section class="container-dashboard">
+        <header class="container-nav">
+            <div class="logo">
+                <a href="dashboard.html"><img src="logo.png" alt="PUTI"></a>     
+                <h5>Majlis Ta'lim <br> PT Ulama Tahlil <br>Indonesia</h5>
+            </div>
+            <nav>
+                <a class="nav-link" href="dashboard.html">Dashboard</a>
+                <dipilih class="dipilih"><a href="hasilform.html">Formulir</a></dipilih>
+                <a class="nav-link" href="hasilabsen.html">Absensi</a>
+                <button type="button" onclick="logout()">Log-Out</button>
+            </nav>
+        </header>
+        <div class="container-tampilan">
+            <h2>Formulir</h2>
+            <div id="dashboard">
+                <iframe 
+                    src="https://forms.gle/aA59PrYpY6SRgeCn6"
+                    frameborder="0"
+                    width="100%"
+                    height="100%">
+                </iframe>  
+            </div>
+        </div>
+    </section>
+    <script src="function.js"></script>
+</body>
+</html>
