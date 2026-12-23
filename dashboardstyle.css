@@ -9,17 +9,21 @@ section {
     display: flex;
     flex-direction: row;
     height: 100vh;
+    width: 100%;
 }
 
 /* Bagian Header/Navigasi */
 
 .container-nav {
+    position: fixed;
+    height: 100%;
     padding: 30px 30px;
     display: flex;
     flex-direction: column; 
     justify-content: baseline;
     align-items: baseline;
-    background: #7887;
+    background: rgb(2, 203, 203);
+    box-sizing: border-box;
 }
 
 .logo {
@@ -71,46 +75,108 @@ button {
     color: white;
     font-weight: bolder;
     cursor: pointer;
+    transition: 1s;
 }
 
+button:hover {
+    border-radius: 500px;
+    transition: 1s;
+}
 
 
 
 /* Bagian Tampilan */
 
 .container-tampilan {
-    padding: 30px 30px ;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+   
+    box-sizing: border-box;
+    margin-left: 310px;
+    padding: 50px 50px ;
+}
+
+h2 {
+    background: #189a01;
+    color: aliceblue;
+    padding: 0px 40px ;
+    border-radius: 200px;
+
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30pt;
+    margin-bottom: 10px;
+    margin-top: 0px;
 }
 
 #dashboard {
-    background: red;
-    h2 {
-        margin: 0;
-    }
+    margin: 0;
+    width: 100%;
+    flex: 1;
+}
+
+iframe {
+    display: block;
+    flex: 1;
+    border-radius: 50px;
 }
 
 
 @media (max-width: 765px) {
     section {
         flex-direction: column;
+        height: 100vh; /* Pastikan tinggi penuh layar */
     }
 
     .container-nav {
-
+        height: 230px;
+        width: 100%;
         align-items: center;
+        z-index: 10; /* Agar navbar selalu di atas saat scroll */
         nav {
             flex-direction: row;
-            gap: 20px;
+            gap: 10px;
             margin-top: 20px;
             margin-bottom: 0px;
-            line-height: 1.0;
+            line-height: 1;
             a, button {
                 text-align: center;
-                width: 100px;
+                width: 108px;
             }
         }
-        p {
-            display: none;
-        }
+    }
+
+    dipilih {
+        text-align: center;
+    }
+
+    .container-tampilan {
+        margin: 0;
+        margin-top: 230px;
+        padding: 20px;
+        border-radius: 0px;
+        box-sizing: border-box;
+        width: 100%;
+        
+        /* Tambahan penting agar mengisi sisa tinggi layar di HP */
+        flex: 1; 
+        display: flex;
+        flex-direction: column;
+    }
+
+    #dashboard {
+        margin: 0;
+        width: 100%;
+        flex: 1;
+        display: flex; /* Wajib flex agar iframe di dalamnya bisa flex: 1 */
+        flex-direction: column;
+    }
+
+    iframe {
+        width: 100%;
+        height: 100%;
+        flex: 1;
+        min-height: 60vh; /* Tinggi minimal cadangan agar tetap lega */
+        border-radius: 25px; /* Sudut sedikit lebih kecil agar pas di layar HP */
     }
 }
